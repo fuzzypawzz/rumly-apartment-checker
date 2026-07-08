@@ -3,6 +3,10 @@
 Configurable one-shot browser scraper for authenticated pages. The default
 config targets `https://app.rumly.dk/` and prints an apartment count.
 
+## Example Output
+
+![Rumly checker terminal output](docs/images/rumly-check-terminal.png)
+
 ## Setup
 
 ```bash
