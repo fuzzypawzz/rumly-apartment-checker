@@ -1,0 +1,20 @@
+{
+  "name": "Rumly apartments",
+  "url": "https://app.rumly.dk/",
+  "ready": {
+    "type": "text",
+    "value": "nye boliger der passer til dine ønsker"
+  },
+  "loginText": "Log ind hos Rumly",
+  "result": {
+    "label": "interested owners",
+    "selector": "body",
+    "pattern": "(\\d+)\\s+boligejere der har vist interesse i din bolig",
+    "flags": "i",
+    "group": 1
+  },
+  "browser": {
+    "headless": false,
+    "timeoutMs": 120000
+  }
+}

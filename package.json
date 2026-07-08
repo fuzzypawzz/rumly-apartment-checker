@@ -1,0 +1,21 @@
+{
+  "name": "rumly-apartment-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "count": "node --import tsx src/cli.ts count",
+    "inspect": "node --import tsx src/cli.ts inspect",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.4"
+  }
+}

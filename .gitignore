@@ -1,0 +1,6 @@
+.DS_Store
+.runtime/
+artifacts/
+node_modules/
+dist/
+config.json
